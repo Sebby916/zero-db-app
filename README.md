@@ -24,9 +24,6 @@ The Zero dB icon opens Android's page for the app, where you can uninstall it.
 Works from Android 7.0. Tested on Samsung (Android 14 and later), Realme (Android 13), Sony Xperia 10 II (Android 12)
 and Sony Xperia X Compact (Android 8).
 
-If it doesn't work on your phone, the app keeps a short note of what it tried in
-`Android/data/app.zerodb/files/zerodb-log.txt` (only technical steps, nothing personal). Sending it helps a lot.
-
 ---
 
 ## Italiano
@@ -53,9 +50,6 @@ L'icona di Zero dB apre la pagina di Android dell'app, da cui puoi disinstallarl
 
 Funziona da Android 7.0. Provata su Samsung (Android 14 e successivi), Realme (Android 13), Sony Xperia 10 II
 (Android 12) e Sony Xperia X Compact (Android 8).
-
-Se sul tuo telefono non funziona, l'app tiene una breve nota di quello che ha provato in
-`Android/data/app.zerodb/files/zerodb-log.txt` (solo passaggi tecnici, niente di personale). Mandarla aiuta molto.
 
 ---
 
