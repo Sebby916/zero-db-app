@@ -19,6 +19,9 @@ No screen, no ads, no account, no internet. It works only with the Apple adapter
 Each time, it lowers the media volume first: start listening from low and turn it up.
 If music is already playing when you plug in, it waits until you pause.
 
+Some phones (for example Nothing) already unlock the adapter by themselves. There, the first time, the sound may
+stay off: unplug and plug in again. Zero dB remembers it and leaves those phones alone from then on.
+
 The Zero dB icon opens Android's page for the app, where you can uninstall it.
 
 Works from Android 7.0. Tested on Samsung (Android 14 and later), Realme (Android 13), Sony Xperia 10 II (Android 12)
@@ -45,6 +48,9 @@ tutti gli altri dispositivi.
 
 Ogni volta abbassa prima il volume multimediale: parti basso e poi alza.
 Se la musica sta già suonando quando lo colleghi, aspetta che la metti in pausa.
+
+Alcuni telefoni (per esempio Nothing) sbloccano già l'adattatore da soli. Lì, la prima volta, l'audio può restare
+spento: stacca e ricollega. Zero dB se lo ricorda e da quel momento non tocca più quei telefoni.
 
 L'icona di Zero dB apre la pagina di Android dell'app, da cui puoi disinstallarla.
 
