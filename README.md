@@ -19,8 +19,7 @@ No screen, no ads, no account, no internet. It works only with the Apple adapter
 Each time, it lowers the media volume first: start listening from low and turn it up.
 If music is already playing when you plug in, it waits until you pause.
 
-Not needed on Nothing phones: they already unlock the adapter by themselves. Don't install it there, it would
-leave the sound off.
+Not needed on Nothing phones: there the adapter is already unlocked, so there's no need to install it.
 
 The Zero dB icon opens Android's page for the app, where you can uninstall it.
 
@@ -49,8 +48,7 @@ tutti gli altri dispositivi.
 Ogni volta abbassa prima il volume multimediale: parti basso e poi alza.
 Se la musica sta già suonando quando lo colleghi, aspetta che la metti in pausa.
 
-Sui telefoni Nothing non serve: sbloccano già l'adattatore da soli. Lì non installarla, lascerebbe l'audio
-spento.
+Sui telefoni Nothing non serve: lì l'adattatore è già sbloccato, quindi non c'è bisogno di installarla.
 
 L'icona di Zero dB apre la pagina di Android dell'app, da cui puoi disinstallarla.
 
